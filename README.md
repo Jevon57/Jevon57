@@ -1,4 +1,3 @@
-<img width="480" height="360" alt="cat gif" src="https://github.com/user-attachments/assets/02b33223-621b-4d05-a2ff-27933b77bd21" />
 <h1 align="center">Hi 👋, I'm Jevon</h1>
 <h3 align="center">Information Systems Student at Soegijapranata Catholic University</h3>
 
