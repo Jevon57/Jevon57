@@ -1,6 +1,6 @@
 # Jevon
 Information Systems student at Soegijapranata Catholic University (Unika).
-# Hi 👋, I'm Jevon2
+# Hi 👋, I'm Jevon
 
 ### Students from Soegijapranata Catholic University
 
